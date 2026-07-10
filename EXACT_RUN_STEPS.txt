@@ -1,0 +1,65 @@
+EXACT RUN STEPS
+
+STEP 1:
+Unzip job-tracker-clean.zip.
+
+STEP 2:
+Move the unzipped job-tracker-clean folder to Downloads or Desktop.
+
+STEP 3:
+Open Terminal 1 for backend.
+
+If folder is in Downloads:
+cd ~/Downloads/job-tracker-clean/backend
+
+If folder is on Desktop:
+cd ~/Desktop/job-tracker-clean/backend
+
+STEP 4:
+Run:
+npm install
+touch .env
+nano .env
+
+STEP 5:
+Paste inside .env:
+PORT=5000
+MONGO_URI=PASTE_YOUR_MONGODB_CONNECTION_STRING_HERE
+JWT_SECRET=my_job_tracker_secret_12345
+
+STEP 6:
+Save nano:
+Control + O
+Enter
+Control + X
+
+STEP 7:
+Start backend:
+npm run dev
+
+Keep this terminal open.
+
+Expected backend output:
+MongoDB connected
+Server running on port 5000
+
+STEP 8:
+Open Terminal 2 for frontend.
+
+If folder is in Downloads:
+cd ~/Downloads/job-tracker-clean/frontend
+
+If folder is on Desktop:
+cd ~/Desktop/job-tracker-clean/frontend
+
+STEP 9:
+Run:
+npm install
+npm run dev
+
+STEP 10:
+Open browser:
+http://localhost:5173/login
+
+Register page:
+http://localhost:5173/register
